@@ -1,0 +1,39 @@
+name: "Bug report"
+description: "Report a reproducible problem using synthetic fixtures"
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Never include secrets, API keys, or real customer data."
+  - type: input
+    id: revision
+    attributes:
+      label: Commit or branch
+      placeholder: "Git SHA / branch"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: "Use only synthetic accounts, organizations, and fixture records."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: "Ruby, Rails, PostgreSQL, OS, and sanitized logs."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: "I have removed all credentials and any real customer data."
+          required: true

@@ -1,0 +1,21 @@
+name: "Feature request"
+description: "Propose a scoped improvement to the support desk"
+title: "[Feature] "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Problem and expected outcome
+      description: "Explain the support workflow or engineering area this improves."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: "Note any impact on tenant isolation, AI human-approval guardrails, or routes."
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: "How can this be verified using synthetic fixtures?"
